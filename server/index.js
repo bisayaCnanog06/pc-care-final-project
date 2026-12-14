@@ -8,7 +8,18 @@ const app = express();
 app.use(express.json({ limit: '100kb' }));
 
 const clientUrl = process.env.CLIENT_URL || 'http://localhost:5173';
-app.use(cors({ origin: clientUrl }));
+const allowedOrigins = new Set([
+  clientUrl,
+  'http://localhost:5173',
+  'https://pc-care-final-project-client.vercel.app'
+]);
+
+app.use(cors({
+  origin(origin, callback) {
+    if (!origin || allowedOrigins.has(origin)) return callback(null, true);
+    return callback(new Error('Origin not allowed'));
+  }
+}));
 
 const positiveId = (value) => /^[1-9]\d*$/.test(String(value));
 const priorities = new Set(['Low', 'Medium', 'High']);
