@@ -1,4 +1,8 @@
-const BASE_URL = (import.meta.env.VITE_API_URL || 'http://localhost:3000').replace(/\/$/, '');
+const configuredUrl = import.meta.env.VITE_API_URL || 'http://localhost:3000';
+const BASE_URL = (import.meta.env.PROD
+  ? 'https://pc-care-final-project-server.vercel.app'
+  : configuredUrl
+).replace(/\/$/, '');
 
 async function request(path, options = {}) {
   const response = await fetch(`${BASE_URL}${path}`, {
