@@ -15,10 +15,8 @@ Add each member and role:
 
 | Member | Role |
 |---|---|
-| Add member name | Front end |
-| Add member name | Back end |
-| Add member name | Database and deployment |
-| Add member name | Testing and documentation |
+| Mark Joseph R. Dañez | Full-stack development and project deployment |
+| Jaymar Randell V. Gonzaga | Front-end, database, testing, and documentation |
 
 ## Major table
 
