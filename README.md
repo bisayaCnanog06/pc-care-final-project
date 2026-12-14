@@ -7,7 +7,7 @@ PC CARE is a repair-ticket management application for school computer laboratori
 Add the live client URL here after deployment:
 
 - Client: `https://pc-care-final-project-client.vercel.app`
-- API: `https://pc-care-final-project-server-o6q12s3be-pc-care.vercel.app`
+- API: `https://pc-care-final-project-server.vercel.app`
 
 ## Team
 
@@ -15,8 +15,8 @@ Add each member and role:
 
 | Member | Role |
 |---|---|
-| Mark Joseph R. Dañez | Full-stack development and project deployment |
-| Jaymar Randell V. Gonzaga | Front-end, database, testing, and documentation |
+| Mark Joseph R. Dañez | Full-stack development, database setup, GitHub, and deployment |
+| Jaymar Randell V. Gonzaga | Front-end, database testing, documentation, and quality review |
 
 ## Major table
 
@@ -104,12 +104,25 @@ Do not commit real Supabase credentials or `.env` files.
 
 ## Screenshots
 
-Add screenshots of:
+### Hosted ticket list
 
-- the hosted ticket list,
-- the Add/Edit form,
-- the detail view,
-- the responsive 360 px layout.
+![PC CARE ticket list](docs/screenshots/list-desktop.png)
+
+### Add/Edit ticket form
+
+![PC CARE ticket form](docs/screenshots/form-desktop.png)
+
+### Ticket detail view
+
+![PC CARE ticket detail](docs/screenshots/detail-desktop.png)
+
+### 360 px mobile layout
+
+![PC CARE mobile ticket list](docs/screenshots/list-mobile.png)
+
+## Individual reflections
+
+Both members must submit their own 200–300-word reflection in Classroom. The reflection must describe what was built, the hardest bug and how it was fixed, what would be done differently, and a percent contribution for each member.
 
 ## Security checklist
 

@@ -136,4 +136,12 @@ a { color: inherit; }
   .detail-full { grid-column: auto; }
   .form-actions { display: grid; grid-template-columns: 1fr 1fr; }
   .button { width: 100%; }
+  .table-wrap { overflow-x: visible; }
+  .ticket-table { min-width: 0; display: block; }
+  .ticket-table thead { display: none; }
+  .ticket-table tbody { display: grid; gap: 10px; padding: 10px; }
+  .ticket-table tr { display: grid; border: 1px solid var(--gray-200); border-radius: 10px; overflow: hidden; }
+  .ticket-table td { display: grid; grid-template-columns: 110px minmax(0, 1fr); align-items: start; border-bottom: 1px solid var(--gray-100); padding: 9px 10px; }
+  .ticket-table td:last-child { border-bottom: 0; }
+  .ticket-table td::before { content: attr(data-label); color: var(--gray-500); font-size: 11px; font-weight: 800; text-transform: uppercase; }
 }
