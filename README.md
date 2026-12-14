@@ -6,8 +6,8 @@ PC CARE is a repair-ticket management application for school computer laboratori
 
 Add the live client URL here after deployment:
 
-- Client: `https://replace-with-client.vercel.app`
-- API: `https://replace-with-api.vercel.app`
+- Client: `https://pc-care-final-project-client.vercel.app`
+- API: `https://pc-care-final-project-server-o6q12s3be-pc-care.vercel.app`
 
 ## Team
 
