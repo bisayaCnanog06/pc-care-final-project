@@ -33,7 +33,7 @@ export default function TicketForm({ ticket, onSave }) {
       setValues({
         computer_id: String(ticket.computer_id),
         reported_by: String(ticket.reported_by),
-        date_reported: ticket.date_reported,
+        date_reported: String(ticket.date_reported).slice(0, 10),
         priority: ticket.priority,
         current_status: ticket.current_status,
         problem_description: ticket.problem_description

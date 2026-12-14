@@ -151,7 +151,7 @@ function DetailPage() {
       <section className="panel detail-grid">
         <div><span>Computer</span><strong>{ticket.asset_tag}</strong><small>{ticket.brand} {ticket.model}</small></div>
         <div><span>Reported by</span><strong>{ticket.reported_by_name}</strong></div>
-        <div><span>Date reported</span><strong>{ticket.date_reported}</strong></div>
+        <div><span>Date reported</span><strong>{String(ticket.date_reported).slice(0, 10)}</strong></div>
         <div><span>Priority</span><strong>{ticket.priority}</strong></div>
         <div><span>Status</span><strong>{ticket.current_status}</strong></div>
         <div className="detail-full"><span>Problem description</span><p>{ticket.problem_description}</p></div>
